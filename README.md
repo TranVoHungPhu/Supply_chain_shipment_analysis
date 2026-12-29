@@ -19,6 +19,6 @@ On time = delivered on or before the scheduled date. Freight cost covers only li
 Data: Supply Chain Shipment Pricing Data (Kaggle).
 
 ## Dashboard
-![Overview](overview.png)
-![Vendor Performance](vendor.png)
-![Logistics](logistics.png)
+![Overview](Overview.png)
+![Vendor Performance](Vendor Performance.png)
+![Logistics](Logistics.png)
