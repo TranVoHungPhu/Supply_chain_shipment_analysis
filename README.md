@@ -20,5 +20,5 @@ Data: Supply Chain Shipment Pricing Data (Kaggle).
 
 ## Dashboard
 ![Overview](Overview.png)
-![Vendor Performance](Vendor Performance.png)
+![Vendor Performance](Vendor%20Performance.png)
 ![Logistics](Logistics.png)
